@@ -2,13 +2,13 @@
 
 Claude Code와 Codex 세션을 한 화면에 여러 개 띄워 쓰는 맥용 앱입니다. 어떤 세션이 일하는 중이고, 어떤 세션이 내 답을 기다리는지 색으로 알려 줍니다.
 
-> 공식 [Orca](https://github.com/stablyai/orca)(Lovecast Inc.)와 [Orca+](https://github.com/VIsion-Hub-KR/orca-plus)(Vision Hub)를 지니어스에서 고쳐 쓰는 **비공식 버전**입니다. 두 곳과 제휴하거나 보증을 받은 것이 아닙니다.
+> 공개 프로그램 [Orca](https://github.com/stablyai/orca)를 지니어스에서 고쳐 쓰는 **비공식 버전**입니다. Orca 제작사와 제휴하거나 보증을 받은 것이 아닙니다.
 
 ## 설치하기
 
-**필요한 것:** 애플 실리콘(M1 이상) 맥, macOS 13.4 이상. 세션에서 쓸 Claude Code나 Codex는 따로 설치되어 있어야 합니다.
+**필요한 것:** 애플 실리콘(M1 이상) 맥, macOS 13.4 이상. **윈도우와 인텔 맥에서는 아직 쓸 수 없습니다.** 세션에서 쓸 Claude Code나 Codex는 따로 설치되어 있어야 합니다.
 
-1. Orca나 Orca+를 쓰고 있었다면 **⌘Q**로 끕니다.
+1. Orca를 쓰고 있었다면 **⌘Q**로 끕니다.
 2. **터미널** 앱을 열고 아래 한 줄을 붙여 넣은 뒤 Enter를 누릅니다.
 
 ```bash
@@ -53,7 +53,7 @@ curl -fsSL https://raw.githubusercontent.com/magiclamp-jinius/orca-jinius/main/i
 ## 알아 둘 것
 
 - **⌘Q로 앱을 꺼도 세션은 계속 돕니다.** 메뉴의 "완전히 종료"는 세션까지 끕니다.
-- **Orca, Orca+와 함께 켜지 않습니다.** 셋이 같은 데이터를 쓰므로 한 번에 하나만 켭니다.
+- **기존 Orca와 함께 켜지 않습니다.** 같은 데이터를 쓰므로 한 번에 하나만 켭니다.
 - **되돌리기:** Orca-Jinius를 ⌘Q로 끄고 쓰던 Orca를 엽니다.
 
 ![Orca-Jinius 소개](images/intro.png)
@@ -62,8 +62,8 @@ curl -fsSL https://raw.githubusercontent.com/magiclamp-jinius/orca-jinius/main/i
 
 ## 소스
 
-[source/orca-jinius.patch](source/orca-jinius.patch)는 공식 Orca 1.4.324([`d785a30f`](https://github.com/stablyai/orca/commit/d785a30f152398afcc3be6f59f7c3c41b3a38d4c))에서 바뀐 전부이고, 나머지는 앱을 만들고 시험할 때 쓴 스크립트입니다.
+[source/orca-jinius.patch](source/orca-jinius.patch)는 공식 Orca 1.4.324([`d785a30f`](https://github.com/stablyai/orca/commit/d785a30f152398afcc3be6f59f7c3c41b3a38d4c))에서 바뀐 전부입니다.
 
 ## 라이선스
 
-[MIT](LICENSE). Orca © Lovecast Inc., Orca+ © Vision Hub. 글꼴 Pretendard는 [SIL OFL 1.1](source/kit/PretendardVariable-LICENSE.txt)입니다.
+[MIT](LICENSE). 원저작자 표시는 LICENSE 파일에 있습니다. 글꼴 Pretendard는 [SIL OFL 1.1](source/LICENSE-Pretendard.txt)입니다.

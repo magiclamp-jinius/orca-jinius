@@ -10,7 +10,7 @@ main(){
   newer(){ [[ "$1" != "$2" && "$(printf '%s\n%s\n' "$1" "$2" | sort -V | tail -1)" = "$1" ]]; }
   [[ "$(uname -s)" = Darwin && "$(sysctl -n hw.optional.arm64 2>/dev/null)" = 1 ]] || stop "애플 실리콘(M1 이상) 맥에서만 됩니다."
   newer 13.4 "$(sw_vers -productVersion)" && stop "macOS 13.4 이상이 필요합니다."
-  # 세 앱은 같은 데이터를 쓴다. 더 새 공식판이 쓰던 데이터를 옛 판으로 여는 일을 막는다.
+  # 기존 Orca와 같은 데이터를 쓴다. 더 새 공식판이 쓰던 데이터를 옛 판으로 여는 일을 막는다.
   for app in /Applications/Orca.app "$HOME/Applications/Orca.app"; do
     [[ -d "$app" ]] || continue
     v=$(plutil -extract CFBundleShortVersionString raw "$app/Contents/Info.plist")
